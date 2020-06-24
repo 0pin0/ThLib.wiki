@@ -1,4 +1,8 @@
-Welcome to the ThLib wiki!
+Welcome to the 東方書庫防衛 wiki!
+
+[首頁](https://github.com/0pin0/HomeProj/wiki)
+
+***
 
 [遊戲介紹](https://github.com/0pin0/ThLib/wiki/%E9%81%8A%E6%88%B2%E4%BB%8B%E7%B4%B9)
 
