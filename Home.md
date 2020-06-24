@@ -10,5 +10,8 @@ Welcome to the 東方書庫防衛 wiki!
 
 [遊戲說明文件]( https://github.com/0pin0/ThLib/wiki/%E9%81%8A%E6%88%B2%E8%AA%AA%E6%98%8E%E6%96%87%E4%BB%B6 )
 
+***
+[首頁](https://github.com/0pin0/HomeProj/wiki)
 
+# END
 
